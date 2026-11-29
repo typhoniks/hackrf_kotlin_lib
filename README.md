@@ -80,3 +80,10 @@ Contributions are welcome! To contribute:
 
 Demantz for the original HackRF Android Interface project.  https://github.com/demantz/hackrf_android
     The open-source SDR community for their valuable contributions and support.
+
+
+---
+
+## Learn software-defined radio hands-on
+
+This project comes from what we teach at **[Ocsaly Academy](https://ocsaly.com/?utm_source=github&utm_medium=readme&utm_campaign=repos&utm_content=hackrf_footer)**. Our **[Software Defined Radio training](https://ocsaly.com/courses/software-defined-radio-training/?utm_source=github&utm_medium=readme&utm_campaign=repos&utm_content=hackrf_course)** shows you how to capture, analyze and replay real radio signals with HackRF and RTL-SDR.
